@@ -69,6 +69,8 @@ agentordeal mcp --command "python -m your_mcp_server" --out out
 `out/demo-hardened/scorecard.{json,html}`, prints the comparison, and
 prints each run's citation string.
 
+For a 15-minute walkthrough covering scorecards, probe model v2, and local MCP servers, see the [Quickstart](docs/QUICKSTART.md) guide.
+
 ## How the benchmark works
 
 The agent *system* is tested, not the base model: its instruction
